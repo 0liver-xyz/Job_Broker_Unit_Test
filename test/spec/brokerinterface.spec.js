@@ -4,7 +4,7 @@ var path = require('path');
 
 var modulePath = path.join( __dirname, "../../src/broker.js");
 var brokerModule = require(modulePath);
-var broker = new brokerModule.JobBroker();
+var broker = new brokerModule.JobBroker(true);
 
 var flag;
 var numQueueAlerts;
